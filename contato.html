@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clínica Vida Plena — Contato</title>
+    <link rel="stylesheet" href="base.css">
+</head>
+<body>
+    <div class="wrapper">
+        <div class="menu">
+            <h2>Vida Plena</h2>
+            <ul>
+                <li><a href="index.html">Página Principal</a></li>
+                <li><a href="sobre.html">Sobre a Clínica</a></li>
+                <li><a href="horarios.html">Horário de Atendimento</a></li>
+                <li><a href="contato.html" class="active">Contato</a></li>
+            </ul>
+        </div>
+
+        <div class="main">
+            <div class="header">
+                <img src="assets/header-contato.svg" alt="Banner da página Contato com ícone de envelope">
+            </div>
+
+            <div class="content">
+                <h1>Contato e Localização</h1>
+
+                <h2>Canais de Atendimento</h2>
+                <ul>
+                    <li><strong>Telefone fixo:</strong> (11) 3000-0000</li>
+                    <li><strong>WhatsApp:</strong> (11) 90000-0000</li>
+                    <li><strong>Endereço:</strong> Av. Paulista, 1000 — Bela Vista, São Paulo/SP — CEP 01310-100</li>
+                </ul>
+
+                <h2>Onde Estamos</h2>
+                <iframe
+                    class="map-frame"
+                    src="https://maps.google.com/maps?q=Av.%20Paulista,%201000,%20Sao%20Paulo&t=&z=15&ie=UTF8&iwloc=&output=embed"
+                    title="Mapa de localização da Clínica Vida Plena"
+                    allowfullscreen
+                    loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade"
+                ></iframe>
+
+                <h2>Envie uma Mensagem</h2>
+                <form action="#" method="post" onsubmit="alert('Mensagem enviada (simulação).'); return false;">
+                    <fieldset>
+                        <legend>Formulário de Contato</legend>
+
+                        <div class="form-group">
+                            <label for="nome">Nome:</label>
+                            <input type="text" id="nome" name="nome" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">E-mail:</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="assunto">Assunto:</label>
+                            <input type="text" id="assunto" name="assunto" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="mensagem">Mensagem:</label>
+                            <textarea id="mensagem" name="mensagem" rows="5" required></textarea>
+                        </div>
+
+                        <button type="submit">Enviar</button>
+                        <button type="reset">Limpar</button>
+                    </fieldset>
+                </form>
+            </div>
+
+            <div class="footer">
+                <p><strong>Clínica Vida Plena</strong> — Av. Paulista, 1000, Bela Vista — São Paulo/SP</p>
+                <p>Telefone: (11) 3000-0000 | WhatsApp: (11) 90000-0000 | E-mail: contato@clinicavidaplena.example</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

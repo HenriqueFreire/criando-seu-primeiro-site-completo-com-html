@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="220" viewBox="0 0 1200 220">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d4f5c"/>
+      <stop offset="100%" stop-color="#26a69a"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="220" fill="url(#bg)"/>
+  <circle cx="1060" cy="110" r="95" fill="rgba(255,255,255,0.08)"/>
+  <rect x="1048" y="65" width="24" height="90" rx="5" fill="#ffffff" opacity="0.9"/>
+  <rect x="1015" y="98" width="90" height="24" rx="5" fill="#ffffff" opacity="0.9"/>
+  <text x="64" y="102" font-family="Arial, sans-serif" font-size="42" font-weight="bold" fill="#ffffff">Clínica Vida Plena</text>
+  <text x="64" y="142" font-family="Arial, sans-serif" font-size="20" fill="#e0f2f1">Cuidado multidisciplinar e atendimento humanizado para você e sua família</text>
+</svg>

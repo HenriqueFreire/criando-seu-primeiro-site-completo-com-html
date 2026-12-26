@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="220" viewBox="0 0 1200 220">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#006064"/>
+      <stop offset="100%" stop-color="#00838f"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="220" fill="url(#bg)"/>
+  <rect x="990" y="68" width="140" height="86" rx="8" fill="none" stroke="#ffffff" stroke-width="8" opacity="0.9"/>
+  <path d="M994 74 L1060 122 L1126 74" fill="none" stroke="#ffffff" stroke-width="8" stroke-linejoin="round"/>
+  <text x="64" y="102" font-family="Arial, sans-serif" font-size="42" font-weight="bold" fill="#ffffff">Contato e Localização</text>
+  <text x="64" y="142" font-family="Arial, sans-serif" font-size="20" fill="#e0f7fa">Fale com a nossa equipe por telefone, WhatsApp ou formulário</text>
+</svg>

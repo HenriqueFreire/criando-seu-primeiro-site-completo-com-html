@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="220" viewBox="0 0 1200 220">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1565c0"/>
+      <stop offset="100%" stop-color="#26a69a"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="220" fill="url(#bg)"/>
+  <circle cx="1060" cy="110" r="68" fill="none" stroke="#ffffff" stroke-width="10" opacity="0.9"/>
+  <path d="M1060 66 L1060 112 L1094 128" fill="none" stroke="#ffffff" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="64" y="102" font-family="Arial, sans-serif" font-size="42" font-weight="bold" fill="#ffffff">Horário de Atendimento</text>
+  <text x="64" y="142" font-family="Arial, sans-serif" font-size="20" fill="#e3f2fd">Confira nossos horários por especialidade e agende sua consulta</text>
+</svg>
